@@ -267,6 +267,31 @@
 </span></span><span class="line"><span class="cl">        -make jms_mariadb<span class="p">;</span>
 </span></span><span class="line"><span class="cl">        -make jms_redis<span class="p">;</span>
 </span></span><span class="line"><span class="cl">        -make jms_all
+</span></span></code></pre></div><ul>
+<li>Jumpserver v5</li>
+</ul>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="cp">#!/bin/bash
+</span></span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">docker rm -f jms_all_v5
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">#docker volume rm jms-pgdata jms-data 2&gt;/dev/null</span>
+</span></span><span class="line"><span class="cl">docker volume create jms-pgdata
+</span></span><span class="line"><span class="cl">docker volume create jms-data
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">docker run -d --name jms_all_v5 <span class="se">\
+</span></span></span><span class="line"><span class="cl">  -p 443:80 <span class="se">\
+</span></span></span><span class="line"><span class="cl">  -p 2222:2222 <span class="se">\
+</span></span></span><span class="line"><span class="cl">  -e <span class="nv">SECRET_KEY</span><span class="o">=</span>B3f2w8P2PfxIAS7s4URrD9YmSbtqX4vXdPUL555kL9XPUOWrmy <span class="se">\
+</span></span></span><span class="line"><span class="cl">  -e <span class="nv">BOOTSTRAP_TOKEN</span><span class="o">=</span>7Q11Vz6R2J5BLAdO <span class="se">\
+</span></span></span><span class="line"><span class="cl">  -e <span class="nv">DB_PASSWORD</span><span class="o">=</span>nu4x599Wq7u0Bn8EABh3J68G <span class="se">\
+</span></span></span><span class="line"><span class="cl">  -e <span class="nv">LOG_LEVEL</span><span class="o">=</span>INFO <span class="se">\
+</span></span></span><span class="line"><span class="cl">  -e <span class="nv">DOMAINS</span><span class="o">=</span>jumpserver-jdt.jdcloud.com:443 <span class="se">\
+</span></span></span><span class="line"><span class="cl">  --privileged<span class="o">=</span><span class="nb">true</span> <span class="se">\
+</span></span></span><span class="line"><span class="cl">  -v jms-pgdata:/var/lib/postgresql <span class="se">\
+</span></span></span><span class="line"><span class="cl">  -v jms-data:/opt/data <span class="se">\
+</span></span></span><span class="line"><span class="cl">  jumpserver/jms_all:v5.2.1
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1"># PGPASSWORD=&#39;nu4x599Wq7u0Bn8EABh3J68G&#39; psql -h 127.0.0.1 -p 5432 -U postgres -d jumpserver</span>
 </span></span></code></pre></div></div>
     <footer class="article-footer"><ul class="article-tag-list" itemprop="keywords"><li class="article-tag-list-item" data-aos="zoom-in">
       <a
@@ -288,7 +313,7 @@
     id="article-nav"
     data-aos="fade-up"
   ><div class="article-nav-link-wrap article-nav-link-left"><img
-              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg1.webp"
+              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg8.webp"
               data-sizes="auto"
               alt="Kubernetes日志系统之ELK集群"
               class="lazyload"
@@ -296,7 +321,7 @@
         <div class="article-nav-caption">前一篇</div>
         <h3 class="article-nav-title">Kubernetes日志系统之ELK集群</h3>
       </div><div class="article-nav-link-wrap article-nav-link-right"><img
-              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg7.webp"
+              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg10.webp"
               data-sizes="auto"
               alt="Docker部署prometheus"
               class="lazyload"
@@ -313,10 +338,10 @@
       zoehuawang
     </div><div>
         <span class="icon-brush"
-          >&nbsp;53.4k</span
+          >&nbsp;53.5k</span
         >
         &nbsp;|&nbsp;
-        <span class="icon-coffee">&nbsp;02:05</span>
+        <span class="icon-coffee">&nbsp;02:06</span>
       </div></div>
 </footer>
 <div class="sidebar-top">

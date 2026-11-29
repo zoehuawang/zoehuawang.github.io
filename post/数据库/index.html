@@ -195,7 +195,9 @@
     <div class="hr-line"></div><div class="e-content article-entry" itemprop="articleBody"><h1 id="postgresql">
 <a class="header-anchor" href="#postgresql"></a>
 &ndash;—————————Postgresql—————————&ndash;
-</h1><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">
+</h1><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1">#docker运行pgsql</span>
+</span></span><span class="line"><span class="cl">docker run --name postgres -e <span class="nv">POSTGRES_PASSWORD</span><span class="o">=</span>Aa123456 -d postgresql:17.4
+</span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c1"># 备份整个库</span>
 </span></span><span class="line"><span class="cl">pg_dump -U username -h 172.16.200.150 -P <span class="m">5322</span> -d dbname -Fp --no-owner --no-privileges -f /tmp/backup.sql
 </span></span><span class="line"><span class="cl">
@@ -957,7 +959,7 @@ xtrabackup快速迁移mysql数据库
     id="article-nav"
     data-aos="fade-up"
   ><div class="article-nav-link-wrap article-nav-link-left"><img
-              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg9.webp"
+              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg4.webp"
               data-sizes="auto"
               alt="Keepalived高可用配置"
               class="lazyload"
@@ -982,10 +984,10 @@ xtrabackup快速迁移mysql数据库
       zoehuawang
     </div><div>
         <span class="icon-brush"
-          >&nbsp;53.4k</span
+          >&nbsp;53.5k</span
         >
         &nbsp;|&nbsp;
-        <span class="icon-coffee">&nbsp;02:05</span>
+        <span class="icon-coffee">&nbsp;02:06</span>
       </div></div>
 </footer>
 <div class="sidebar-top">
