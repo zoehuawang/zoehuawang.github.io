@@ -42,6 +42,26 @@
     
 
     <item>
+      <title>Docker部署prometheus</title>
+      <link>/post/docker%E9%83%A8%E7%BD%B2prometheus/</link>
+      <pubDate>Tue, 28 Jan 2025 10:56:08 &#43;0800</pubDate>
+      <author>w19891102@126.com (zoehuawang)</author>
+      <guid>/post/docker%E9%83%A8%E7%BD%B2prometheus/</guid>
+      <description>
+        <![CDATA[<h1>Docker部署prometheus</h1><p>作者：zoehuawang（w19891102@126.com）</p>
+        
+          
+        
+        <hr><p>本文2025-01-28首发于<a href='/'>︶烟花散尽不问繁华┈┾</a>，最后修改于2025-01-28</p>]]>
+      </description>
+      
+        <category>Docker</category>
+      
+    </item>
+    
+    
+
+    <item>
       <title>Docker快速部署jumpserver</title>
       <link>/post/docker%E5%BF%AB%E9%80%9F%E9%83%A8%E7%BD%B2jumpserver/</link>
       <pubDate>Thu, 23 Jan 2025 10:56:08 &#43;0800</pubDate>
