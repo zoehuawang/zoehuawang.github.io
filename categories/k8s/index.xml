@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>K8S on ︶烟花散尽不问繁华┈┾</title>
+    <title>K8s on ︶烟花散尽不问繁华┈┾</title>
     <link>/categories/k8s/</link>
     <description>Recent content from ︶烟花散尽不问繁华┈┾</description>
     <generator>Hugo</generator>
@@ -18,6 +18,26 @@
     <atom:link href="/categories/k8s/index.xml" rel="self" type="application/rss&#43;xml" />
     
 
+    
+    
+
+    <item>
+      <title>Kubernetes之redis集群</title>
+      <link>/post/kubernetes%E4%B9%8Bredis%E9%9B%86%E7%BE%A4/</link>
+      <pubDate>Sat, 05 Dec 2026 11:36:24 &#43;0800</pubDate>
+      <author>w19891102@126.com (zoehuawang)</author>
+      <guid>/post/kubernetes%E4%B9%8Bredis%E9%9B%86%E7%BE%A4/</guid>
+      <description>
+        <![CDATA[<h1>Kubernetes之redis集群</h1><p>作者：zoehuawang（w19891102@126.com）</p>
+        
+          
+        
+        <hr><p>本文2026-12-05首发于<a href='/'>︶烟花散尽不问繁华┈┾</a>，最后修改于2026-12-05</p>]]>
+      </description>
+      
+        <category>K8S</category>
+      
+    </item>
     
     
 
@@ -193,26 +213,6 @@
           
         
         <hr><p>本文2023-06-15首发于<a href='/'>︶烟花散尽不问繁华┈┾</a>，最后修改于2023-06-15</p>]]>
-      </description>
-      
-        <category>K8S</category>
-      
-    </item>
-    
-    
-
-    <item>
-      <title>Kubernetes之StatefulSet部署etcd集群</title>
-      <link>/post/kubernetes%E4%B9%8Bstatefulset%E9%83%A8%E7%BD%B2etcd%E9%9B%86%E7%BE%A4/</link>
-      <pubDate>Tue, 13 Jun 2023 11:35:16 &#43;0800</pubDate>
-      <author>w19891102@126.com (zoehuawang)</author>
-      <guid>/post/kubernetes%E4%B9%8Bstatefulset%E9%83%A8%E7%BD%B2etcd%E9%9B%86%E7%BE%A4/</guid>
-      <description>
-        <![CDATA[<h1>Kubernetes之StatefulSet部署etcd集群</h1><p>作者：zoehuawang（w19891102@126.com）</p>
-        
-          
-        
-        <hr><p>本文2023-06-13首发于<a href='/'>︶烟花散尽不问繁华┈┾</a>，最后修改于2023-06-13</p>]]>
       </description>
       
         <category>K8S</category>
