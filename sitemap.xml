@@ -4,13 +4,22 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>/</loc>
-    <lastmod>2026-12-05T11:36:24+08:00</lastmod>
+    <lastmod>2026-12-08T11:36:24+08:00</lastmod>
   </url><url>
     <loc>/categories/</loc>
-    <lastmod>2026-12-05T11:36:24+08:00</lastmod>
+    <lastmod>2026-12-08T11:36:24+08:00</lastmod>
   </url><url>
     <loc>/categories/k8s/</loc>
-    <lastmod>2026-12-05T11:36:24+08:00</lastmod>
+    <lastmod>2026-12-08T11:36:24+08:00</lastmod>
+  </url><url>
+    <loc>/post/kubernetes%E4%B9%8Brabbitmq%E9%9B%86%E7%BE%A4/</loc>
+    <lastmod>2026-12-08T11:36:24+08:00</lastmod>
+  </url><url>
+    <loc>/tags/rabbitmq/</loc>
+    <lastmod>2026-12-08T11:36:24+08:00</lastmod>
+  </url><url>
+    <loc>/tags/</loc>
+    <lastmod>2026-12-08T11:36:24+08:00</lastmod>
   </url><url>
     <loc>/tags/kafka/</loc>
     <lastmod>2026-12-05T11:36:24+08:00</lastmod>
@@ -22,9 +31,6 @@
     <lastmod>2026-12-05T11:36:24+08:00</lastmod>
   </url><url>
     <loc>/tags/redis/</loc>
-    <lastmod>2026-12-05T11:36:24+08:00</lastmod>
-  </url><url>
-    <loc>/tags/</loc>
     <lastmod>2026-12-05T11:36:24+08:00</lastmod>
   </url><url>
     <loc>/post/kubernetes%E4%B9%8Bmysql%E7%9A%84mgr%E5%A4%9A%E4%B8%BB%E9%9B%86%E7%BE%A4/</loc>
