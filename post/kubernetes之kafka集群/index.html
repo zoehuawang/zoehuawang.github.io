@@ -276,7 +276,25 @@
 </span></span></span></code></pre></div><ul>
 <li>创建StatefulSet</li>
 </ul>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-gdscript3" data-lang="gdscript3"><span class="line"><span class="cl"><span class="n">apiVersion</span><span class="p">:</span> <span class="n">apps</span><span class="o">/</span><span class="n">v1</span>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-gdscript3" data-lang="gdscript3"><span class="line"><span class="cl"><span class="o">---</span>
+</span></span><span class="line"><span class="cl"><span class="n">apiVersion</span><span class="p">:</span> <span class="n">v1</span>
+</span></span><span class="line"><span class="cl"><span class="n">kind</span><span class="p">:</span> <span class="n">Service</span>
+</span></span><span class="line"><span class="cl"><span class="n">metadata</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">  <span class="n">name</span><span class="p">:</span> <span class="n">kafka</span>
+</span></span><span class="line"><span class="cl">  <span class="n">namespace</span><span class="p">:</span> <span class="n">default</span>
+</span></span><span class="line"><span class="cl"><span class="n">spec</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">  <span class="n">selector</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">    <span class="n">app</span><span class="p">:</span> <span class="n">kafka</span>
+</span></span><span class="line"><span class="cl">  <span class="n">type</span><span class="p">:</span> <span class="n">ClusterIP</span>
+</span></span><span class="line"><span class="cl">  <span class="n">clusterIP</span><span class="p">:</span> <span class="n">None</span>
+</span></span><span class="line"><span class="cl">  <span class="n">publishNotReadyAddresses</span><span class="p">:</span> <span class="bp">true</span>
+</span></span><span class="line"><span class="cl">  <span class="n">ports</span><span class="p">:</span>
+</span></span><span class="line"><span class="cl">  <span class="o">-</span> <span class="n">name</span><span class="p">:</span> <span class="n">plaintext</span>
+</span></span><span class="line"><span class="cl">    <span class="n">port</span><span class="p">:</span> <span class="mi">9092</span>
+</span></span><span class="line"><span class="cl">  <span class="o">-</span> <span class="n">name</span><span class="p">:</span> <span class="n">controller</span>
+</span></span><span class="line"><span class="cl">    <span class="n">port</span><span class="p">:</span> <span class="mi">9093</span>
+</span></span><span class="line"><span class="cl"><span class="o">---</span>
+</span></span><span class="line"><span class="cl"><span class="n">apiVersion</span><span class="p">:</span> <span class="n">apps</span><span class="o">/</span><span class="n">v1</span>
 </span></span><span class="line"><span class="cl"><span class="n">kind</span><span class="p">:</span> <span class="n">StatefulSet</span>
 </span></span><span class="line"><span class="cl"><span class="n">metadata</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">  <span class="n">name</span><span class="p">:</span> <span class="n">kafka</span>
@@ -479,7 +497,7 @@
     id="article-nav"
     data-aos="fade-up"
   ><div class="article-nav-link-wrap article-nav-link-left"><img
-              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg8.webp"
+              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg2.webp"
               data-sizes="auto"
               alt="Kubernetes之redis集群"
               class="lazyload"
@@ -487,7 +505,7 @@
         <div class="article-nav-caption">前一篇</div>
         <h3 class="article-nav-title">Kubernetes之redis集群</h3>
       </div><div class="article-nav-link-wrap article-nav-link-right"><img
-              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg7.webp"
+              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg2.webp"
               data-sizes="auto"
               alt="Kubernetes之rabbitmq集群"
               class="lazyload"
@@ -504,7 +522,7 @@
       zoehuawang
     </div><div>
         <span class="icon-brush"
-          >&nbsp;57.7k</span
+          >&nbsp;57.8k</span
         >
         &nbsp;|&nbsp;
         <span class="icon-coffee">&nbsp;02:17</span>
