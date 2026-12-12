@@ -187,9 +187,9 @@
 </span></span><span class="line"><span class="cl">kubectl label node node2 cti/wellcloud-kafkapv<span class="o">=</span>pv-1 cti/wellcloud-kafka<span class="o">=</span>kafka
 </span></span><span class="line"><span class="cl">kubectl label node node3 cti/wellcloud-kafkapv<span class="o">=</span>pv-2 cti/wellcloud-kafka<span class="o">=</span>kafka
 </span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">mkdir -p /export/Data/kafka-0
-</span></span><span class="line"><span class="cl">mkdir -p /export/Data/kafka-1
-</span></span><span class="line"><span class="cl">mkdir -p /export/Data/kafka-2
+</span></span><span class="line"><span class="cl">mkdir -p /export/Data/kafka-0   <span class="c1"># node1上</span>
+</span></span><span class="line"><span class="cl">mkdir -p /export/Data/kafka-1   <span class="c1"># node2上</span>
+</span></span><span class="line"><span class="cl">mkdir -p /export/Data/kafka-2   <span class="c1"># node3上</span>
 </span></span></code></pre></div><ul>
 <li>2.创建pv</li>
 </ul>
@@ -432,7 +432,7 @@
 </span></span><span class="line"><span class="cl">            <span class="o">-</span> <span class="n">name</span><span class="p">:</span> <span class="n">KAFKA_CFG_REPLICA_FETCH_MAX_BYTES</span>
 </span></span><span class="line"><span class="cl">              <span class="n">value</span><span class="p">:</span> <span class="s2">&#34;10485760&#34;</span>
 </span></span><span class="line"><span class="cl">            <span class="o">-</span> <span class="n">name</span><span class="p">:</span> <span class="n">KAFKA_CFG_AUTO_CREATE_TOPICS_ENABLE</span>
-</span></span><span class="line"><span class="cl">              <span class="n">value</span><span class="p">:</span> <span class="s2">&#34;false&#34;</span>
+</span></span><span class="line"><span class="cl">              <span class="n">value</span><span class="p">:</span> <span class="s2">&#34;true&#34;</span>
 </span></span><span class="line"><span class="cl">            <span class="o">-</span> <span class="n">name</span><span class="p">:</span> <span class="n">KAFKA_CFG_DELETE_TOPIC_ENABLE</span>
 </span></span><span class="line"><span class="cl">              <span class="n">value</span><span class="p">:</span> <span class="s2">&#34;false&#34;</span>
 </span></span><span class="line"><span class="cl">            <span class="o">-</span> <span class="n">name</span><span class="p">:</span> <span class="n">KAFKA_CFG_UNCLEAN_LEADER_ELECTION_ENABLE</span>
@@ -497,7 +497,7 @@
     id="article-nav"
     data-aos="fade-up"
   ><div class="article-nav-link-wrap article-nav-link-left"><img
-              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg2.webp"
+              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg6.webp"
               data-sizes="auto"
               alt="Kubernetes之redis集群"
               class="lazyload"
@@ -505,7 +505,7 @@
         <div class="article-nav-caption">前一篇</div>
         <h3 class="article-nav-title">Kubernetes之redis集群</h3>
       </div><div class="article-nav-link-wrap article-nav-link-right"><img
-              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg2.webp"
+              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg10.webp"
               data-sizes="auto"
               alt="Kubernetes之rabbitmq集群"
               class="lazyload"
@@ -522,10 +522,10 @@
       zoehuawang
     </div><div>
         <span class="icon-brush"
-          >&nbsp;57.8k</span
+          >&nbsp;57.9k</span
         >
         &nbsp;|&nbsp;
-        <span class="icon-coffee">&nbsp;02:17</span>
+        <span class="icon-coffee">&nbsp;02:18</span>
       </div></div>
 </footer>
 <div class="sidebar-top">
