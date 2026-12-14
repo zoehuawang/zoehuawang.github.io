@@ -380,7 +380,7 @@
 </span></span><span class="line"><span class="cl">                <span class="n">fieldRef</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">                  <span class="n">fieldPath</span><span class="p">:</span> <span class="n">metadata</span><span class="o">.</span><span class="n">name</span>
 </span></span><span class="line"><span class="cl">            <span class="o">-</span> <span class="n">name</span><span class="p">:</span> <span class="n">KAFKA_CFG_ADVERTISED_LISTENERS</span>
-</span></span><span class="line"><span class="cl">              <span class="n">value</span><span class="p">:</span> <span class="s2">&#34;PLAINTEXT://$(POD_NAME).kafka:9092&#34;</span>
+</span></span><span class="line"><span class="cl">              <span class="n">value</span><span class="p">:</span> <span class="s2">&#34;PLAINTEXT://$(POD_NAME).kafka.$(POD_NAMESPACE).svc.cluster.local:9092&#34;</span>
 </span></span><span class="line"><span class="cl">            <span class="o">-</span> <span class="n">name</span><span class="p">:</span> <span class="n">KAFKA_CFG_PROCESS_ROLES</span>
 </span></span><span class="line"><span class="cl">              <span class="n">value</span><span class="p">:</span> <span class="n">controller</span><span class="p">,</span><span class="n">broker</span>
 </span></span><span class="line"><span class="cl">            <span class="o">-</span> <span class="n">name</span><span class="p">:</span> <span class="n">KAFKA_CFG_CONTROLLER_QUORUM_VOTERS</span>
@@ -497,7 +497,7 @@
     id="article-nav"
     data-aos="fade-up"
   ><div class="article-nav-link-wrap article-nav-link-left"><img
-              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg6.webp"
+              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg8.webp"
               data-sizes="auto"
               alt="Kubernetes之redis集群"
               class="lazyload"
@@ -505,7 +505,7 @@
         <div class="article-nav-caption">前一篇</div>
         <h3 class="article-nav-title">Kubernetes之redis集群</h3>
       </div><div class="article-nav-link-wrap article-nav-link-right"><img
-              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg10.webp"
+              data-src="https://raw.githubusercontent.com/zoehuawang/images/main/bg6.webp"
               data-sizes="auto"
               alt="Kubernetes之rabbitmq集群"
               class="lazyload"
