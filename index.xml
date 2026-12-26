@@ -12,12 +12,32 @@
     
     <copyright>本博客所有文章除特别声明外，均采用 BY-NC-SA 许可协议。转载请注明出处！</copyright>
     
-    <lastBuildDate>Tue, 08 Dec 2026 11:36:24 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:36:24 +0800</lastBuildDate>
     
     
     <atom:link href="/index.xml" rel="self" type="application/rss&#43;xml" />
     
 
+    
+    
+
+    <item>
+      <title>Kubernetes之redis哨兵模式集群</title>
+      <link>/post/kubernetes%E4%B9%8Bredis%E5%93%A8%E5%85%B5%E6%A8%A1%E5%BC%8F%E9%9B%86%E7%BE%A4/</link>
+      <pubDate>Fri, 25 Dec 2026 11:36:24 &#43;0800</pubDate>
+      <author>w19891102@126.com (zoehuawang)</author>
+      <guid>/post/kubernetes%E4%B9%8Bredis%E5%93%A8%E5%85%B5%E6%A8%A1%E5%BC%8F%E9%9B%86%E7%BE%A4/</guid>
+      <description>
+        <![CDATA[<h1>Kubernetes之redis哨兵模式集群</h1><p>作者：zoehuawang（w19891102@126.com）</p>
+        
+          
+        
+        <hr><p>本文2026-12-25首发于<a href='/'>︶烟花散尽不问繁华┈┾</a>，最后修改于2026-12-25</p>]]>
+      </description>
+      
+        <category>K8S</category>
+      
+    </item>
     
     
 
@@ -196,26 +216,6 @@
       </description>
       
         <category>运维</category>
-      
-    </item>
-    
-    
-
-    <item>
-      <title>轻量级sip工具sipsak</title>
-      <link>/post/%E8%BD%BB%E9%87%8F%E7%BA%A7sip%E5%B7%A5%E5%85%B7sipsak/</link>
-      <pubDate>Sun, 02 Feb 2025 10:57:18 &#43;0800</pubDate>
-      <author>w19891102@126.com (zoehuawang)</author>
-      <guid>/post/%E8%BD%BB%E9%87%8F%E7%BA%A7sip%E5%B7%A5%E5%85%B7sipsak/</guid>
-      <description>
-        <![CDATA[<h1>轻量级sip工具sipsak</h1><p>作者：zoehuawang（w19891102@126.com）</p>
-        
-          
-        
-        <hr><p>本文2025-02-02首发于<a href='/'>︶烟花散尽不问繁华┈┾</a>，最后修改于2025-02-02</p>]]>
-      </description>
-      
-        <category></category>
       
     </item>
     
